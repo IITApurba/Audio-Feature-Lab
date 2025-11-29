@@ -1,0 +1,34 @@
+# OS artifacts
+.DS_Store
+
+# Python bytecode/cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Build/distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Editor/IDE metadata
+.vscode/
+.idea/
+
+# Logs and temp
+*.log
+*.tmp
+
+# Data/artifacts
+feature_extraction/
+*.wav
+*.mp3
+*.flac
